@@ -1,0 +1,39 @@
+/* Layout.css */
+.layout {
+  min-height: 100vh;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 10px;
+  background: #f8fafc;
+}
+
+.content-wrapper {
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 0 24px;
+  min-height: calc(100vh - 154px);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .content-wrapper {
+    padding: 0 16px;
+    min-height: calc(100vh - 144px);
+  }
+}
+
+@media (max-width: 480px) {
+  .content-wrapper {
+    padding: 0 12px;
+    min-height: calc(100vh - 134px);
+  }
+
+  .main-content {
+    padding-top: 16px;
+  }
+}

@@ -1,0 +1,101 @@
+nextjs/
+│
+├── 📦 Configuration Files
+│   ├── package.json                    # Dependencies & npm scripts
+│   ├── next.config.js                  # Next.js configuration
+│   ├── jsconfig.json                   # JavaScript config (path aliases)
+│   ├── .eslintrc.json                  # ESLint configuration
+│   └── .gitignore                      # Git ignore rules
+│
+├── 📘 Documentation
+│   ├── README.md                       # Full project documentation
+│   ├── QUICKSTART.md                   # Quick start guide
+│   ├── FILE_STRUCTURE.md               # Complete file listing
+│   ├── SETUP_INSTRUCTIONS.txt          # Setup instructions
+│   └── FOLDER_TREE.txt                 # This file
+│
+├── 📁 public/                          # Static assets (served as-is)
+│   └── assets/
+│       └── logo.png                    # GRIM logo image
+│
+└── 📁 src/                             # Source code
+    │
+    ├── middleware.js                   # Next.js middleware (route protection)
+    │
+    ├── 📁 app/                         # App Router (Next.js 14)
+    │   │
+    │   ├── layout.jsx                  # Root layout (HTML wrapper)
+    │   ├── globals.css                 # Global CSS styles
+    │   ├── page.jsx                    # Home page (redirects)
+    │   │
+    │   ├── 📁 (auth)/                  # Auth route group
+    │   │   └── 📁 login/
+    │   │       ├── page.jsx            # Login page component
+    │   │       └── login.css           # Login styles
+    │   │
+    │   └── 📁 (dashboard)/             # Dashboard route group
+    │       ├── layout.jsx              # Dashboard layout (with Header)
+    │       ├── dashboard-layout.css    # Layout styles
+    │       │
+    │       └── 📁 dashboard/
+    │           ├── page.jsx            # Dashboard page
+    │           └── Dashboard.css       # Dashboard styles
+    │
+    ├── 📁 components/                  # Reusable React components
+    │   ├── 📁 layout/
+    │   │   ├── Header.jsx              # Header component
+    │   │   ├── Header.css              # Header styles
+    │   │   ├── SubHeader.jsx           # Breadcrumb component
+    │   │   └── SubHeader.css           # SubHeader styles
+    │   │
+    │   ├── 📁 common/                  # (Empty - ready for common components)
+    │   ├── 📁 modals/                  # (Empty - ready for modals)
+    │   ├── 📁 cart/                    # (Empty - ready for cart components)
+    │   └── 📁 dashboard/               # (Empty - ready for dashboard components)
+    │
+    ├── 📁 hooks/                       # Custom React hooks
+    │   └── useLoading.jsx              # Loading state management hook
+    │
+    ├── 📁 lib/                         # Core utilities (Empty - ready)
+    ├── 📁 services/                    # API services (Empty - ready)
+    ├── 📁 styles/                      # Additional styles (Empty - ready)
+    ├── 📁 types/                       # TypeScript types (Empty - ready)
+    └── 📁 utils/                       # Helper functions (Empty - ready)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 STATISTICS:
+  • Total Files Created: 23
+  • Total Directories: 15+
+  • Pages Implemented: 3 (Home, Login, Dashboard)
+  • Components: 2 (Header, SubHeader)
+  • Hooks: 1 (useLoading)
+  • CSS Files: 7
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 KEY FEATURES:
+
+  ✅ Next.js 14 App Router
+  ✅ Route Groups: (auth), (dashboard)
+  ✅ Server & Client Components
+  ✅ Login Authentication
+  ✅ Dashboard with Stats
+  ✅ Responsive Header
+  ✅ Search Functionality
+  ✅ Cart Integration (ready)
+  ✅ Profile Dropdown
+  ✅ Path Aliases (@/)
+  ✅ Image Optimization
+  ✅ Middleware Protection
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 TO RUN:
+
+  1. cd E:\GRIM-UI\nextjs
+  2. npm install
+  3. npm run dev
+  4. Open http://localhost:3000
+
+═══════════════════════════════════════════════════════════════════════════════
